@@ -1,0 +1,2998 @@
+100tb.svg
+7 new logos — 100tb, authy, dat, gitup, neonmetrics, productboard, re…
+10 years ago
+500px.svg
+Update logos
+5 years ago
+active-campaign-icon.svg
+Add 8 logos
+4 years ago
+active-campaign.svg
+Add 8 logos
+4 years ago
+adobe-after-effects.svg
+Add Adobe logos
+3 years ago
+adobe-animate.svg
+Add Adobe logos
+3 years ago
+adobe-dreamweaver.svg
+Add Adobe logos
+3 years ago
+adobe-icon.svg
+Add 8 logos
+11 months ago
+adobe-illustrator.svg
+Add Adobe logos
+3 years ago
+adobe-incopy.svg
+Add Adobe logos
+3 years ago
+adobe-indesign.svg
+Add Adobe logos
+3 years ago
+adobe-lightroom.svg
+Add Adobe logos
+3 years ago
+adobe-photoshop.svg
+Add Adobe logos
+3 years ago
+adobe-premiere.svg
+Add Adobe logos
+3 years ago
+adobe-xd.svg
+Add Adobe logos
+3 years ago
+adobe.svg
+Add 8 logos
+11 months ago
+adonisjs-icon.svg
+Add 8 logos
+3 years ago
+adonisjs.svg
+Add 8 logos
+3 years ago
+adroll.svg
+Update logos
+5 years ago
+adyen.svg
+Add 8 logos
+7 years ago
+aerogear.svg
+Add 12 logos
+3 years ago
+aerospike-icon.svg
+Update logos
+3 years ago
+aerospike.svg
+Update logos
+3 years ago
+aha.svg
+Add 8 logos
+3 years ago
+airbnb-icon.svg
+Update logos
+3 years ago
+airbnb.svg
+Update logos
+3 years ago
+airbrake.svg
+Update logos
+5 years ago
+airflow-icon.svg
+Update logos
+3 years ago
+airflow.svg
+Update logos
+3 years ago
+airtable.svg
+6 new and 4 updated logos — airtable, drift, fomo, redux-observable, …
+9 years ago
+aix.svg
+Add 8 logos
+3 years ago
+akamai.svg
+8 new logos — aws-cloudfront, akamai, box, cloudflare, falcor, fastly…
+10 years ago
+akka.svg
+add 8 new logos – admob, akka, game-analytics, gatsby, glamorous, jam…
+8 years ago
+alfresco.svg
+7 new logos — alfresco, cloud9, cpanel, flat-ui, jquery-mobile, posit…
+10 years ago
+algolia.svg
+Update Algolia
+7 years ago
+alpinejs-icon.svg
+Add 11 logos
+4 years ago
+alpinejs.svg
+Add 11 logos
+4 years ago
+altair.svg
+update 5 logos – elasticsearch, firefox, graphql, kotlin, visual-stud…
+8 years ago
+amazon-chime.svg
+8 new logos – amazon-chime, amazon-connect, codefund, contentful, eta…
+8 years ago
+amazon-connect.svg
+8 new logos – amazon-chime, amazon-connect, codefund, contentful, eta…
+8 years ago
+amd.svg
+Add 12 logos
+3 years ago
+amex-digital.svg
+Update 4 logos
+2 years ago
+amex.svg
+Update 4 logos
+2 years ago
+amp-icon.svg
+Add 10 logos
+5 years ago
+amp.svg
+Add 10 logos
+5 years ago
+ampersand.svg
+add 7 new logos and update nodejs — ampersand, aurelia, containership…
+9 years ago
+amplication-icon.svg
+Add 8 logos
+3 years ago
+amplication.svg
+Add 8 logos
+3 years ago
+amplitude-icon.svg
+Add 8 logos
+4 years ago
+amplitude.svg
+Add 8 logos
+4 years ago
+analog.svg
+Add 8 logos
+2 years ago
+android-icon.svg
+Update 3 logos
+2 years ago
+android-vertical.svg
+Update 3 logos
+2 years ago
+android.svg
+Update 3 logos
+2 years ago
+angellist.svg
+add 7 new logos — 6px, algolia, angellist, cockpit, discord, juju, mantl
+9 years ago
+angular-icon.svg
+Update 3 logos
+2 years ago
+angular.svg
+Update 3 logos
+2 years ago
+ansible.svg
+change logos preserveAspectRatio to xMidYMid
+10 years ago
+ant-design.svg
+Add 8 logos
+5 years ago
+anthropic-icon.svg
+Add 9 logos
+2 years ago
+anthropic.svg
+Add 9 logos
+2 years ago
+apache-camel.svg
+Add 8 logos
+6 years ago
+apache-flink-icon.svg
+Add 8 logos
+2 years ago
+apache-flink.svg
+Add 8 logos
+2 years ago
+apache-spark.svg
+Add 8 logos
+2 years ago
+apache-superset-icon.svg
+Add 8 logos
+2 years ago
+apache-superset.svg
+Add 8 logos
+2 years ago
+apache.svg
+add 9 new logos – caffe2, ebanx, fly, IBM, mapbox, pingy, scaledrone,…
+8 years ago
+apache_cloudstack.svg
+change logos preserveAspectRatio to xMidYMid
+10 years ago
+apiary.svg
+change logos preserveAspectRatio to xMidYMid
+10 years ago
+apidog-icon.svg
+Add 8 logos
+last year
+apidog.svg
+Add 8 logos
+last year
+apollostack.svg
+update apollo logo
+9 years ago
+apostrophe.svg
+Update 2 logos
+4 years ago
+appbaseio-icon.svg
+Update logos
+5 years ago
+appbaseio.svg
+Update logos
+5 years ago
+appcenter-icon.svg
+Add 10 logos
+3 years ago
+appcenter.svg
+Add 10 logos
+3 years ago
+appcircle-icon.svg
+Add 10 logos
+5 years ago
+appcircle.svg
+Add 10 logos
+5 years ago
+appcode.svg
+Update logos
+3 years ago
+appdynamics-icon.svg
+Update logos
+3 years ago
+appdynamics.svg
+Update logos
+3 years ago
+appium.svg
+Update logos
+5 years ago
+apple-app-store.svg
+Add 8 logos
+6 years ago
+apple-pay.svg
+add 6 new logos and update 4
+7 years ago
+apple.svg
+The Big OS update - 14 new logos
+10 years ago
+applitools-icon.svg
+Add 8 logos
+2 years ago
+applitools.svg
+Add 8 logos
+2 years ago
+appsignal-icon.svg
+Update icons
+6 years ago
+appsignal.svg
+Update icons
+6 years ago
+apptentive.svg
+Update logos
+3 years ago
+appveyor.svg
+7 new logos — apollo, appveyor, dependencyci, front, perf-rocks, scap…
+9 years ago
+appwrite-icon.svg
+Add 8 logos
+3 years ago
+appwrite.svg
+Add 8 logos
+3 years ago
+arangodb-icon.svg
+Update logos
+3 years ago
+arangodb.svg
+Update logos
+3 years ago
+arc.svg
+Add 8 logos
+2 years ago
+architect-icon.svg
+Add 8 logos
+3 years ago
+architect.svg
+Add 8 logos
+3 years ago
+archlinux.svg
+7 new logos — archlinux, dockbit, graphcool, keycdn, torus, typescrip…
+9 years ago
+arduino.svg
+change logos preserveAspectRatio to xMidYMid
+10 years ago
+argo-icon.svg
+Add 8 logos
+3 years ago
+argo.svg
+Add 8 logos
+3 years ago
+arm.svg
+Add 12 logos
+3 years ago
+armory-icon.svg
+Update logos
+3 years ago
+armory.svg
+Update logos
+3 years ago
+asana-icon.svg
+Update logos
+3 years ago
+asana.svg
+Update logos
+3 years ago
+asciidoctor.svg
+Add 10 logos
+5 years ago
+assembla-icon.svg
+Add 8 logos
+3 years ago
+assembla.svg
+Add 8 logos
+3 years ago
+astro-icon.svg
+Update 7 logos and remove 2
+3 weeks ago
+astro.svg
+Update 7 logos and remove 2
+3 weeks ago
+astronomer.svg
+Update logos
+3 years ago
+async-api-icon.svg
+Add 12 logos
+2 years ago
+async-api.svg
+Add 12 logos
+2 years ago
+atlassian.svg
+add 6 new logos and update 4
+7 years ago
+atom-icon.svg
+Update logos
+5 years ago
+atom.svg
+Update logos
+5 years ago
+atomic-icon.svg
+Update logos
+5 years ago
+atomic.svg
+Update logos
+5 years ago
+atomicojs-icon.svg
+Add 8 logos
+3 years ago
+atomicojs.svg
+Add 8 logos
+3 years ago
+aurelia.svg
+add 7 new logos and update nodejs — ampersand, aurelia, containership…
+9 years ago
+aurora.svg
+7 new logos — aurora, mapzen, nomad, pixate, puppy-linux, sparkcentra…
+10 years ago
+auth0-icon.svg
+Update auth0 and mithril
+4 years ago
+auth0.svg
+Update auth0 and mithril
+4 years ago
+authy.svg
+Update logos
+3 years ago
+autoit.svg
+7 new logos — 500px, autoit, gravatar, percy, pushbullet, redhat, xero
+10 years ago
+autoprefixer.svg
+change logos preserveAspectRatio to xMidYMid
+10 years ago
+ava.svg
+🎉 1000 logos! add 8 logos – ava, branch, cypress, fabric_io, fastlane…
+8 years ago
+awesome.svg
+change logos preserveAspectRatio to xMidYMid
+10 years ago
+aws-amplify.svg
+Add 11 logos
+4 years ago
+aws-api-gateway.svg
+Add AWS logos and update old ones
+3 years ago
+aws-app-mesh.svg
+Add AWS logos and update old ones
+3 years ago
+aws-appflow.svg
+Add AWS logos and update old ones
+3 years ago
+aws-appsync.svg
+Add AWS logos and update old ones
+3 years ago
+aws-athena.svg
+Add AWS logos and update old ones
+3 years ago
+aws-aurora.svg
+Add AWS logos and update old ones
+3 years ago
+aws-backup.svg
+Add AWS logos and update old ones
+3 years ago
+aws-batch.svg
+Add AWS logos and update old ones
+3 years ago
+aws-certificate-manager.svg
+Add AWS logos and update old ones
+3 years ago
+aws-cloudformation.svg
+Add AWS logos and update old ones
+3 years ago
+aws-cloudfront.svg
+Add AWS logos and update old ones
+3 years ago
+aws-cloudsearch.svg
+Add AWS logos and update old ones
+3 years ago
+aws-cloudtrail.svg
+Add AWS logos and update old ones
+3 years ago
+aws-cloudwatch.svg
+Add AWS logos and update old ones
+3 years ago
+aws-codebuild.svg
+Add AWS logos and update old ones
+3 years ago
+aws-codecommit.svg
+Add AWS logos and update old ones
+3 years ago
+aws-codedeploy.svg
+Add AWS logos and update old ones
+3 years ago
+aws-codepipeline.svg
+Add AWS logos and update old ones
+3 years ago
+aws-codestar.svg
+Add AWS logos and update old ones
+3 years ago
+aws-cognito.svg
+Add AWS logos and update old ones
+3 years ago
+aws-config.svg
+Add AWS logos and update old ones
+3 years ago
+aws-documentdb.svg
+Add AWS logos and update old ones
+3 years ago
+aws-dynamodb.svg
+Add AWS logos and update old ones
+3 years ago
+aws-ec2.svg
+Add AWS logos and update old ones
+3 years ago
+aws-ecs.svg
+Add AWS logos and update old ones
+3 years ago
+aws-eks.svg
+Add AWS logos and update old ones
+3 years ago
+aws-elastic-beanstalk.svg
+Add AWS logos and update old ones
+3 years ago
+aws-elasticache.svg
+Add AWS logos and update old ones
+3 years ago
+aws-elb.svg
+Add AWS logos and update old ones
+3 years ago
+aws-eventbridge.svg
+Add AWS logos and update old ones
+3 years ago
+aws-fargate.svg
+Add AWS logos and update old ones
+3 years ago
+aws-glacier.svg
+Add AWS logos and update old ones
+3 years ago
+aws-glue.svg
+Add AWS logos and update old ones
+3 years ago
+aws-iam.svg
+Add AWS logos and update old ones
+3 years ago
+aws-keyspaces.svg
+Add AWS logos and update old ones
+3 years ago
+aws-kinesis.svg
+Add AWS logos and update old ones
+3 years ago
+aws-kms.svg
+Add AWS logos and update old ones
+3 years ago
+aws-lake-formation.svg
+Add AWS logos and update old ones
+3 years ago
+aws-lambda.svg
+Add AWS logos and update old ones
+3 years ago
+aws-lightsail.svg
+Add 14 logos
+4 years ago
+aws-mq.svg
+Add AWS logos and update old ones
+3 years ago
+aws-msk.svg
+Add AWS logos and update old ones
+3 years ago
+aws-neptune.svg
+Add AWS logos and update old ones
+3 years ago
+aws-open-search.svg
+Add AWS logos and update old ones
+3 years ago
+aws-opsworks.svg
+Add AWS logos and update old ones
+3 years ago
+aws-quicksight.svg
+Add AWS logos and update old ones
+3 years ago
+aws-rds.svg
+Add AWS logos and update old ones
+3 years ago
+aws-redshift.svg
+Add AWS logos and update old ones
+3 years ago
+aws-route53.svg
+Add AWS logos and update old ones
+3 years ago
+aws-s3.svg
+Add AWS logos and update old ones
+3 years ago
+aws-secrets-manager.svg
+Add AWS logos and update old ones
+3 years ago
+aws-ses.svg
+Add AWS logos and update old ones
+3 years ago
+aws-shield.svg
+Add AWS logos and update old ones
+3 years ago
+aws-sns.svg
+Add AWS logos and update old ones
+3 years ago
+aws-sqs.svg
+Add AWS logos and update old ones
+3 years ago
+aws-step-functions.svg
+Add AWS logos and update old ones
+3 years ago
+aws-systems-manager.svg
+Add AWS logos and update old ones
+3 years ago
+aws-timestream.svg
+Add AWS logos and update old ones
+3 years ago
+aws-vpc.svg
+Add AWS logos and update old ones
+3 years ago
+aws-waf.svg
+Add AWS logos and update old ones
+3 years ago
+aws-xray.svg
+Add AWS logos and update old ones
+3 years ago
+aws.svg
+Update aws logo
+7 years ago
+axios.svg
+Add 8 logos
+4 years ago
+babel.svg
+change logos preserveAspectRatio to xMidYMid
+10 years ago
+backbone-icon.svg
+change logos preserveAspectRatio to xMidYMid
+10 years ago
+backbone.svg
+change logos preserveAspectRatio to xMidYMid
+10 years ago
+backerkit.svg
+9 new logos — aws-opsworks, backerkit, couchbase, groove, helpscout, …
+10 years ago
+baker-street.svg
+7 new logos — baker street, eager, immutable, manifoldjs, react-route…
+10 years ago
+balena.svg
+Add 10 logos
+5 years ago
+bamboo.svg
+Add 8 logos
+6 years ago
+basecamp-icon.svg
+Update logos
+3 years ago
+basecamp.svg
+Update logos
+3 years ago
+basekit.svg
+Update icons
+6 years ago
+baseline.svg
+Add 8 icons
+2 years ago
+bash-icon.svg
+Fix markup
+5 years ago
+bash.svg
+Fix markup
+5 years ago
+batch.svg
+Update logos
+3 years ago
+beats.svg
+Add 10 logos
+6 years ago
+behance.svg
+9 new logos — atomic, behance, deviantart, dribbble, jruby, marvel, p…
+10 years ago
+bem-2.svg
+change logos preserveAspectRatio to xMidYMid
+10 years ago
+bem.svg
+change logos preserveAspectRatio to xMidYMid
+10 years ago
+bigpanda.svg
+9 new logos — bigpanda, clickdeploy, customer.io, get satisfaction, g…
+10 years ago
+bing.svg
+Update 6 logos
+2 years ago
+biomejs-icon.svg
+Update 6 logos
+11 months ago
+biomejs.svg
+Update 6 logos
+11 months ago
+bitbar.svg
+Add 10 logos
+3 years ago
+bitbucket.svg
+add 6 new logos and update 4
+7 years ago
+bitcoin.svg
+7 new logos — bitcoin, changetip, ello, flattr, gratipay, patreon, sl…
+10 years ago
+bitnami.svg
+8 new logos — aws-api-gateway, bitnami, cloudacademy, consul, hiberna…
+10 years ago
+bitrise-icon.svg
+Update 10 logos
+6 years ago
+bitrise.svg
+Update 10 logos
+6 years ago
+blender.svg
+Add 10 logos
+5 years ago
+blitzjs-icon.svg
+Add 11 logos
+4 years ago
+blitzjs.svg
+Add 11 logos
+4 years ago
+blocs.svg
+change logos preserveAspectRatio to xMidYMid
+10 years ago
+blogger.svg
+Update icons
+6 years ago
+blossom.svg
+change logos preserveAspectRatio to xMidYMid
+10 years ago
+blueprint.svg
+11 new logos – blueprint, brave, egghead, hasura, itsalive, milligram…
+8 years ago
+bluesky.svg
+Add 8 logos
+11 months ago
+bluetooth.svg
+9 new logos — aws-mobilehub, bluetooth, chartblocks, gunicorn, looker…
+10 years ago
+booqable-icon.svg
+Update 4 logos
+3 years ago
+booqable.svg
+Update 4 logos
+3 years ago
+bootstrap.svg
+Update logos
+3 years ago
+bosun.svg
+9 new logos < base, bosun, coderwall, crashlytics, crowdprocess, mail…
+10 years ago
+botanalytics.svg
+add 8 new logos – botanalytics, microcosm, moon, nextjs, octodns, san…
+8 years ago
+bourbon.svg
+change logos preserveAspectRatio to xMidYMid
+10 years ago
+bower.svg
+change logos preserveAspectRatio to xMidYMid
+10 years ago
+box.svg
+Update logos
+3 years ago
+brackets.svg
+change logos preserveAspectRatio to xMidYMid
+10 years ago
+brainjs.svg
+Add 8 logos
+3 years ago
+branch-icon.svg
+Update logos
+3 years ago
+branch.svg
+Update logos
+3 years ago
+brandfolder-icon.svg
+Update icons
+6 years ago
+brandfolder.svg
+Update icons
+6 years ago
+brave.svg
+11 new logos – blueprint, brave, egghead, hasura, itsalive, milligram…
+8 years ago
+braze-icon.svg
+Update logos
+3 years ago
+braze.svg
+Update logos
+3 years ago
+broadcom-icon.svg
+Add 12 logos
+3 years ago
+broadcom.svg
+Add 12 logos
+3 years ago
+broccoli.svg
+10 new logos — broccoli, fabric, intercom, knex, modulus, origami, re…
+10 years ago
+brotli.svg
+Add 9 logos
+7 years ago
+browserify-icon.svg
+change logos preserveAspectRatio to xMidYMid
+10 years ago
+browserify.svg
+change logos preserveAspectRatio to xMidYMid
+10 years ago
+browserling.svg
+7 new logos — aws-cloudwatch, browserling, hacker-one, humongous, mix…
+10 years ago
+browserslist.svg
+Add 9 logos
+7 years ago
+browserstack.svg
+change logos preserveAspectRatio to xMidYMid
+10 years ago
+browsersync.svg
+9 new logos — browsersync, buck, componentkit, concrete5, delicious, …
+10 years ago
+brunch.svg
+Update logos
+3 years ago
+bubble-icon.svg
+Add 8 logos
+3 years ago
+bubble.svg
+Add 8 logos
+3 years ago
+buck.svg
+9 new logos — browsersync, buck, componentkit, concrete5, delicious, …
+10 years ago
+buddy.svg
+update 4 logos – buddy, saltstack, saucelabs, zendesk
+8 years ago
+buffer.svg
+9 new logos — adroll, appdynamics, bitballoon, buffer, code school, m…
+10 years ago
+bugherd-icon.svg
+Update logos
+3 years ago
+bugherd.svg
+Update logos
+3 years ago
+bugsee.svg
+8 new logos – armory, aws-kinesis, bugsee, floydhub, nanonets, peer5,…
+8 years ago
+bugsnag.svg
+Update 2 logos
+2 years ago
+builder-io-icon.svg
+Add 8 logos
+3 years ago
+builder-io.svg
+Add 8 logos
+3 years ago
+buildkite-icon.svg
+Add 10 logos
+5 years ago
+buildkite.svg
+Add 10 logos
+5 years ago
+bulma.svg
+Add 10 logos
+6 years ago
+bun.svg
+Add 8 logos
+3 years ago
+bunny-net-icon.svg
+Add 8 logos
+3 years ago
+bunny-net.svg
+Add 8 logos
+3 years ago
+c-plusplus.svg
+Update logos
+3 years ago
+c-sharp.svg
+Update 7 logos and remove 2
+3 weeks ago
+c.svg
+10 new logos
+10 years ago
+cachet.svg
+add css3 official icon, fix cachet path
+10 years ago
+cakephp-icon.svg
+Update logos
+5 years ago
+cakephp.svg
+Update logos
+5 years ago
+calibre-icon.svg
+Add 8 logos
+3 years ago
+calibre.svg
+Add 8 logos
+3 years ago
+campaignmonitor-icon.svg
+Update icons
+6 years ago
+campaignmonitor.svg
+Update icons
+6 years ago
+canjs.svg
+change logos preserveAspectRatio to xMidYMid
+10 years ago
+capacitorjs-icon.svg
+Add 10 logos
+5 years ago
+capacitorjs.svg
+Add 10 logos
+5 years ago
+capistrano.svg
+change logos preserveAspectRatio to xMidYMid
+10 years ago
+carbide.svg
+add 7 new logos — carbide, codepicnic, gusto, heron, pipefy, sagui, s…
+9 years ago
+cardano-icon.svg
+Add 8 logos
+3 years ago
+cardano.svg
+Add 8 logos
+3 years ago
+cassandra.svg
+change logos preserveAspectRatio to xMidYMid
+10 years ago
+centos-icon.svg
+7 new logos — cloudant, grape, jelastic, lumen, metabase, quay, rkt
+10 years ago
+centos.svg
+The Big OS update - 14 new logos
+10 years ago
+certbot.svg
+7 new logos – certbot, doubleclick, letsencrypt, marko, morpheus, rax…
+8 years ago
+ceylon.svg
+Add 8 logos
+4 years ago
+chai.svg
+change logos preserveAspectRatio to xMidYMid
+10 years ago
+chalk.svg
+change logos preserveAspectRatio to xMidYMid
+10 years ago
+chargebee-icon.svg
+Add 10 logos
+6 years ago
+chargebee.svg
+Add 10 logos
+6 years ago
+chartjs.svg
+Add 8 logos
+last year
+chef.svg
+change logos preserveAspectRatio to xMidYMid
+10 years ago
+chevereto.svg
+7 new logos — chevereto, envoyer, flocker, kore, t3, weave, wiredtree
+10 years ago
+chroma.svg
+Add 8 logos
+2 years ago
+chromatic-icon.svg
+Add 11 logos
+6 years ago
+chromatic.svg
+Add 11 logos
+6 years ago
+chrome-web-store.svg
+Add 8 logos
+3 years ago
+chrome.svg
+Update 3 logos
+2 years ago
+cinder.svg
+Add 14 logos
+4 years ago
+circleci.svg
+change logos preserveAspectRatio to xMidYMid
+10 years ago
+cirrus-ci.svg
+Add 10 logos
+5 years ago
+cirrus.svg
+12 new logos - the money update
+9 years ago
+claude-icon.svg
+Add 8 logos
+11 months ago
+claude.svg
+Add 8 logos
+11 months ago
+clio-lang.svg
+Add 8 logos
+3 years ago
+clion.svg
+Update logos
+3 years ago
+cljs.svg
+change logos preserveAspectRatio to xMidYMid
+10 years ago
+clojure.svg
+change logos preserveAspectRatio to xMidYMid
+10 years ago
+close.svg
+10 new logos < bugherd, close, coverity, craft, heap, loggly, phaicon…
+10 years ago
+cloud9.svg
+7 new logos — alfresco, cloud9, cpanel, flat-ui, jquery-mobile, posit…
+10 years ago
+cloudacademy-icon.svg
+Update logos
+5 years ago
+cloudacademy.svg
+Update logos
+5 years ago
+cloudcraft.svg
+7 new logos
+10 years ago
+cloudflare-icon.svg
+Update 5 logos
+2 years ago
+cloudflare-workers-icon.svg
+Add 8 logos
+3 years ago
+cloudflare-workers.svg
+Add 8 logos
+3 years ago
+cloudflare.svg
+Update 5 logos
+2 years ago
+cloudinary-icon.svg
+Update logos
+3 years ago
+cloudinary.svg
+Update logos
+3 years ago
+cloudlinux.svg
+7 new logos — cloudlinux, doctrine, etcd, periscope, treasuredata, x-…
+10 years ago
+cobalt.svg
+add 7 new logos — 6px, algolia, angellist, cockpit, discord, juju, mantl
+9 years ago
+cockpit.svg
+add 7 new logos — 6px, algolia, angellist, cockpit, discord, juju, mantl
+9 years ago
+cocoapods.svg
+change logos preserveAspectRatio to xMidYMid
+10 years ago
+coda-icon.svg
+Add coda icon
+3 years ago
+coda.svg
+Add 8 logos
+3 years ago
+codacy.svg
+Add 9 logos
+7 years ago
+codebase.svg
+change logos preserveAspectRatio to xMidYMid
+10 years ago
+codebeat.svg
+7 new logos — codebeat, cyclejs, deppbot, elm, opsee, pyup, strider
+9 years ago
+codecademy.svg
+11 new logos — aerospike, codecademy, coursera, disqus, dropbox, goog…
+10 years ago
+codeception.svg
+Update logos
+3 years ago
+codeclimate-icon.svg
+Update logos
+3 years ago
+codeclimate.svg
+Update logos
+3 years ago
+codecov-icon.svg
+Update logos
+3 years ago
+codecov.svg
+Update logos
+3 years ago
+codefactor-icon.svg
+Update logos
+5 years ago
+codefactor.svg
+Update logos
+5 years ago
+codeigniter-icon.svg
+Update logos
+3 years ago
+codeigniter.svg
+Update logos
+3 years ago
+codepen-icon.svg
+Update logos
+3 years ago
+codepen.svg
+Update logos
+3 years ago
+codersrank-icon.svg
+Update logos
+3 years ago
+codersrank.svg
+Update logos
+3 years ago
+coderwall.svg
+9 new logos < base, bosun, coderwall, crashlytics, crowdprocess, mail…
+10 years ago
+codesandbox-icon.svg
+Update logos
+3 years ago
+codesandbox.svg
+Update logos
+3 years ago
+codesee-icon.svg
+Add 8 logos
+3 years ago
+codesee.svg
+Add 8 logos
+3 years ago
+codio.svg
+7 new logos — aws cloudsearch, codio, mattermost, otto, saucelabs, te…
+10 years ago
+codium-icon.svg
+Add 8 logos
+2 years ago
+codium.svg
+Add 8 logos
+2 years ago
+coffeescript.svg
+change logos preserveAspectRatio to xMidYMid
+10 years ago
+commitizen.svg
+Add 14 logos
+4 years ago
+compass.svg
+change logos preserveAspectRatio to xMidYMid
+10 years ago
+componentkit.svg
+Update logos
+3 years ago
+compose-multiplatform.svg
+Add 8 logos
+3 years ago
+compose.svg
+Update logos
+3 years ago
+composer.svg
+7 new logos — aws sns, composer, derby, maps-me, medium, testmunk, zulip
+10 years ago
+conan-io.svg
+Add 10 logos
+5 years ago
+concourse.svg
+7 new logos — asana, concourse, crystal, kemal, linkerd, pug, reactivex
+9 years ago
+concretecms-icon.svg
+Update logos
+3 years ago
+concretecms.svg
+Update logos
+3 years ago
+conda.svg
+Add 8 logos
+3 years ago
+confluence.svg
+add 6 new logos and update 4
+7 years ago
+consul.svg
+Update logos
+3 years ago
+contentful.svg
+8 new logos – amazon-chime, amazon-connect, codefund, contentful, eta…
+8 years ago
+convox-icon.svg
+Update logos
+3 years ago
+convox.svg
+Update logos
+3 years ago
+copyleft-pirate.svg
+6 new logos — bing, copyleft, freedomdefined, microsoft-edge, opera, …
+10 years ago
+copyleft.svg
+6 new logos — bing, copyleft, freedomdefined, microsoft-edge, opera, …
+10 years ago
+corda.svg
+Add 12 logos (web3)
+4 years ago
+cordova.svg
+change logos preserveAspectRatio to xMidYMid
+10 years ago
+couchbase.svg
+9 new logos — aws-opsworks, backerkit, couchbase, groove, helpscout, …
+10 years ago
+couchdb-icon.svg
+Update 10 logos
+6 years ago
+couchdb.svg
+Update 10 logos
+6 years ago
+coursera.svg
+Update 4 icons
+3 years ago
+coveralls.svg
+change logos preserveAspectRatio to xMidYMid
+10 years ago
+cpanel.svg
+7 new logos — alfresco, cloud9, cpanel, flat-ui, jquery-mobile, posit…
+10 years ago
+craftcms.svg
+Update icons
+6 years ago
+crashlytics.svg
+9 new logos < base, bosun, coderwall, crashlytics, crowdprocess, mail…
+10 years ago
+crateio.svg
+Update logos
+3 years ago
+create-react-app.svg
+Add 11 logos
+4 years ago
+createjs.svg
+change logos preserveAspectRatio to xMidYMid
+10 years ago
+crossplane-icon.svg
+Add 8 logos
+2 years ago
+crossplane.svg
+Add 8 logos
+2 years ago
+crucible.svg
+add 6 new logos and update 4
+7 years ago
+crystal.svg
+7 new logos — asana, concourse, crystal, kemal, linkerd, pug, reactivex
+9 years ago
+css-3.svg
+change logos preserveAspectRatio to xMidYMid
+10 years ago
+css-3_official.svg
+add css3 official icon, fix cachet path
+10 years ago
+cssnext.svg
+change logos preserveAspectRatio to xMidYMid
+10 years ago
+cube-icon.svg
+Add 8 logos
+2 years ago
+cube.svg
+Add 8 logos
+2 years ago
+cucumber.svg
+Update logos
+3 years ago
+curl.svg
+Add 8 logos
+4 years ago
+customerio-icon.svg
+Update logos
+5 years ago
+customerio.svg
+Update logos
+5 years ago
+cyclejs.svg
+7 new logos — codebeat, cyclejs, deppbot, elm, opsee, pyup, strider
+9 years ago
+cypress-icon.svg
+Update logos
+3 years ago
+cypress.svg
+Update logos
+3 years ago
+d3.svg
+change logos preserveAspectRatio to xMidYMid
+10 years ago
+dailydev-icon.svg
+Add 8 logos
+2 years ago
+dailydev.svg
+Add 8 logos
+2 years ago
+daisyUI-icon.svg
+Update 7 logos and remove 2
+3 weeks ago
+daisyUI.svg
+Update 7 logos and remove 2
+3 weeks ago
+danfo.svg
+Add 8 logos
+2 years ago
+dart.svg
+Update logos
+3 years ago
+dashlane-icon.svg
+Update logos
+5 years ago
+dashlane.svg
+Update logos
+5 years ago
+data-station.svg
+Add 8 logos
+2 years ago
+database-labs.svg
+7 new logos — database labs, flarum, fluxxor, hbase, mention, sass-do…
+10 years ago
+datadog-icon.svg
+Update 5 logos
+2 years ago
+datadog.svg
+Update 5 logos
+2 years ago
+datagrip.svg
+Add 8 logos
+3 years ago
+datasette-icon.svg
+Add 8 logos
+2 years ago
+datasette.svg
+Add 8 logos
+2 years ago
+dataspell.svg
+Add 8 logos
+3 years ago
+datocms-icon.svg
+Add 8 logos
+5 years ago
+datocms.svg
+Add 8 logos
+5 years ago
+dbt-icon.svg
+Add 8 logos
+3 years ago
+dbt.svg
+Add 8 logos
+3 years ago
+dcos-icon.svg
+Update logos
+5 years ago
+dcos.svg
+Update logos
+5 years ago
+debian.svg
+The Big OS update - 14 new logos
+10 years ago
+delighted-icon.svg
+Update logos
+5 years ago
+delighted.svg
+Update logos
+5 years ago
+deno.svg
+Update deno
+3 years ago
+dependabot.svg
+Add 8 logos
+3 years ago
+deployhq-icon.svg
+Update logos
+3 years ago
+deployhq.svg
+Update logos
+3 years ago
+derby.svg
+7 new logos — aws sns, composer, derby, maps-me, medium, testmunk, zulip
+10 years ago
+descript-icon.svg
+Add 8 logos
+3 years ago
+descript.svg
+Add 8 logos
+3 years ago
+designernews.svg
+change logos preserveAspectRatio to xMidYMid
+10 years ago
+deviantart-icon.svg
+Update logos
+3 years ago
+deviantart.svg
+Update logos
+3 years ago
+dgraph-icon.svg
+Add 8 logos
+3 years ago
+dgraph.svg
+Add 8 logos
+3 years ago
+dialogflow.svg
+Update Google logos
+5 years ago
+digital-ocean-icon.svg
+Update 5 logos
+2 years ago
+digital-ocean.svg
+Update 5 logos
+2 years ago
+dimer.svg
+Add 8 logos
+7 years ago
+dinersclub.svg
+12 new logos - the money update
+9 years ago
+discord-icon.svg
+Update 2 logos
+4 years ago
+discord.svg
+Update 2 logos
+4 years ago
+discourse-icon.svg
+Add 8 logos
+3 years ago
+discourse.svg
+Add 8 logos
+3 years ago
+discover.svg
+12 new logos - the money update
+9 years ago
+disqus.svg
+11 new logos — aerospike, codecademy, coursera, disqus, dropbox, goog…
+10 years ago
+django-icon.svg
+Update logos
+5 years ago
+django.svg
+Update logos
+5 years ago
+dockbit.svg
+7 new logos — archlinux, dockbit, graphcool, keycdn, torus, typescrip…
+9 years ago
+docker-icon.svg
+Update 10 logos
+6 years ago
+docker.svg
+Update 10 logos
+6 years ago
+doctrine.svg
+7 new logos — cloudlinux, doctrine, etcd, periscope, treasuredata, x-…
+10 years ago
+docusaurus.svg
+add 7 new logos
+7 years ago
+dojo-icon.svg
+Add 8 logos
+6 years ago
+dojo-toolkit.svg
+Update 4 logos
+6 years ago
+dojo.svg
+Add 8 logos
+6 years ago
+dolt.svg
+Add 8 logos
+2 years ago
+dotnet.svg
+Update logos
+3 years ago
+dovetail-icon.svg
+Add 8 logos
+3 years ago
+dovetail.svg
+Add 8 logos
+3 years ago
+dreamhost.svg
+7 new logos — airbnb, compose, dreamhost, elemental, hostgator, later…
+10 years ago
+dribbble-icon.svg
+9 new logos — atomic, behance, deviantart, dribbble, jruby, marvel, p…
+10 years ago
+dribbble.svg
+9 new logos — atomic, behance, deviantart, dribbble, jruby, marvel, p…
+10 years ago
+drift.svg
+Update logos
+5 years ago
+drip.svg
+Update logos
+5 years ago
+drizzle-icon.svg
+Add 12 logos (web3)
+4 years ago
+drizzle.svg
+Add 12 logos (web3)
+4 years ago
+drone-icon.svg
+Update logos
+5 years ago
+drone.svg
+Update logos
+5 years ago
+drools-icon.svg
+Add 12 logos
+3 years ago
+drools.svg
+Add 12 logos
+3 years ago
+dropbox.svg
+update dropbox and soundcloud
+7 years ago
+dropmark.svg
+Update logos
+5 years ago
+dropzone.svg
+change logos preserveAspectRatio to xMidYMid
+10 years ago
+drupal-icon.svg
+Update logos
+5 years ago
+drupal.svg
+Update logos
+5 years ago
+duckduckgo.svg
+fix duckduckgo mask
+10 years ago
+dynatrace-icon.svg
+Add 8 logos
+4 years ago
+dynatrace.svg
+Add 8 logos
+4 years ago
+dyndns.svg
+Update logos
+3 years ago
+ebanx.svg
+Update logos
+3 years ago
+eclipse-icon.svg
+Update logos
+5 years ago
+eclipse.svg
+Update logos
+5 years ago
+ecma.svg
+Add 10 logos
+3 years ago
+edgedb.svg
+Add 8 logos
+2 years ago
+edgio-icon.svg
+Add 8 logos
+2 years ago
+edgio.svg
+Add 8 logos
+2 years ago
+editorconfig.svg
+Add 10 logos
+4 years ago
+effect-icon.svg
+Add 8 logos
+2 years ago
+effect.svg
+Add 8 logos
+2 years ago
+effector.svg
+Add 8 logos
+2 years ago
+egghead.svg
+11 new logos – blueprint, brave, egghead, hasura, itsalive, milligram…
+8 years ago
+elasticpath-icon.svg
+Add 10 logos
+3 years ago
+elasticpath.svg
+Add 10 logos
+3 years ago
+elasticsearch.svg
+Update logos
+3 years ago
+electron.svg
+8 new logos – eventbrite, expo, message.io, pagekit, steem, trace, ud…
+8 years ago
+element.svg
+Add 8 logos
+7 years ago
+elemental-ui.svg
+7 new logos — airbnb, compose, dreamhost, elemental, hostgator, later…
+10 years ago
+elementary.svg
+9 new logos < crittercism, elementary, grove, leankit, parsehub, type…
+10 years ago
+eleventy.svg
+Add 8 logos
+3 years ago
+ello.svg
+7 new logos — bitcoin, changetip, ello, flattr, gratipay, patreon, sl…
+10 years ago
+elm-classic.svg
+Update logos
+3 years ago
+elm.svg
+Update logos
+3 years ago
+elo.svg
+Update logos
+3 years ago
+emacs-classic.svg
+Update logos
+3 years ago
+emacs.svg
+Update logos
+3 years ago
+embedly.svg
+18 new logos — aws services, convox, embedly, flyjs, kafka, pusher, s…
+10 years ago
+ember-tomster.svg
+change logos preserveAspectRatio to xMidYMid
+10 years ago
+ember.svg
+change logos preserveAspectRatio to xMidYMid
+10 years ago
+emmet.svg
+change logos preserveAspectRatio to xMidYMid
+10 years ago
+enact.svg
+Replace logos
+3 years ago
+engine-yard-icon.svg
+Update logos
+5 years ago
+engine-yard.svg
+Update logos
+5 years ago
+envato.svg
+10 new logos < cachet, coreos, envato, keymetrics, kubernets, mean, m…
+10 years ago
+envoy-icon.svg
+Update 4 icons
+3 years ago
+envoy.svg
+Update 4 icons
+3 years ago
+envoyer.svg
+7 new logos — chevereto, envoyer, flocker, kore, t3, weave, wiredtree
+10 years ago
+eraser-icon.svg
+Add 12 logos
+2 years ago
+eraser.svg
+Add 12 logos
+2 years ago
+erlang.svg
+change logos preserveAspectRatio to xMidYMid
+10 years ago
+esbuild.svg
+Add 8 logos
+4 years ago
+esdoc.svg
+update 3 logos. — algolia, rails and webpack
+9 years ago
+eslint-old.svg
+added 7 new logos — eslint, firebase, hashnode, mobx, mocha, platform…
+9 years ago
+eslint.svg
+added 7 new logos — eslint, firebase, hashnode, mobx, mocha, platform…
+9 years ago
+eta-icon.svg
+Update logos
+3 years ago
+eta.svg
+Update logos
+3 years ago
+etcd.svg
+7 new logos — cloudlinux, doctrine, etcd, periscope, treasuredata, x-…
+10 years ago
+ethereum-color.svg
+Add 12 logos (web3)
+4 years ago
+ethereum.svg
+7 new logos — bluemix, ethereum, gocd, monero, reindex, snyk, webtorrent
+9 years ago
+ethers.svg
+Add 12 logos (web3)
+4 years ago
+ethnio.svg
+Update logos
+3 years ago
+eventbrite-icon.svg
+Update icons
+6 years ago
+eventbrite.svg
+Update icons
+6 years ago
+eventsentry.svg
+fix aspectRatio
+10 years ago
+evergreen-icon.svg
+Add 8 logos
+5 years ago
+evergreen.svg
+Add 8 logos
+5 years ago
+expo-icon.svg
+Update logos
+5 years ago
+expo.svg
+Update logos
+5 years ago
+express.svg
+change logos preserveAspectRatio to xMidYMid
+10 years ago
+fabric.svg
+10 new logos — broccoli, fabric, intercom, knex, modulus, origami, re…
+10 years ago
+facebook.svg
+Update logos
+3 years ago
+faker.svg
+Add 8 logos
+last year
+falcor.svg
+8 new logos — aws-cloudfront, akamai, box, cloudflare, falcor, fastly…
+10 years ago
+fastapi-icon.svg
+Add 8 logos
+2 years ago
+fastapi.svg
+Add 8 logos
+2 years ago
+fastify-icon.svg
+Add 8 logos
+4 years ago
+fastify.svg
+Add 8 logos
+4 years ago
+fastlane.svg
+🎉 1000 logos! add 8 logos – ava, branch, cypress, fabric_io, fastlane…
+8 years ago
+fastly.svg
+Update logos
+3 years ago
+fauna-icon.svg
+Add 8 logos
+3 years ago
+fauna.svg
+Add 8 logos
+3 years ago
+feathersjs.svg
+7 new logos — apitools, feathersjs, litmus, oracle, pivotal tracker, …
+10 years ago
+fedora.svg
+The Big OS update - 14 new logos
+10 years ago
+fetch.svg
+Add 8 logos
+4 years ago
+ffmpeg-icon.svg
+Add 10 logos
+3 years ago
+ffmpeg.svg
+Add 10 logos
+3 years ago
+figma.svg
+Add 11 logos
+6 years ago
+firebase-icon.svg
+Update 7 logos and remove 2
+3 weeks ago
+firebase.svg
+Update 7 logos and remove 2
+3 weeks ago
+firefox.svg
+Update 4 logos
+2 years ago
+flannel.svg
+7 new logos — apphub, dapulse, flannel, launchkit, plastic-scm, proce…
+10 years ago
+flarum.svg
+7 new logos — database labs, flarum, fluxxor, hbase, mention, sass-do…
+10 years ago
+flask.svg
+change logos preserveAspectRatio to xMidYMid
+10 years ago
+flat-ui.svg
+7 new logos — alfresco, cloud9, cpanel, flat-ui, jquery-mobile, posit…
+10 years ago
+flattr-icon.svg
+Update logos
+5 years ago
+flattr.svg
+7 new logos — bitcoin, changetip, ello, flattr, gratipay, patreon, sl…
+10 years ago
+fleep.svg
+Update logos
+5 years ago
+flickr-icon.svg
+Update logos
+3 years ago
+flickr.svg
+Update logos
+3 years ago
+flight.svg
+change logos preserveAspectRatio to xMidYMid
+10 years ago
+floodio.svg
+7 new logos — aurous, floodio, linode, quora, rollupjs, sameroom, turret
+10 years ago
+flow.svg
+Update logos
+3 years ago
+flowxo.svg
+6 new logos + stylus update — appbase, codepush, flowxo, geekbot, pro…
+10 years ago
+floydhub.svg
+8 new logos – armory, aws-kinesis, bugsee, floydhub, nanonets, peer5,…
+8 years ago
+flutter.svg
+Add 8 logos
+6 years ago
+flux.svg
+change logos preserveAspectRatio to xMidYMid
+10 years ago
+fluxxor.svg
+7 new logos — database labs, flarum, fluxxor, hbase, mention, sass-do…
+10 years ago
+fly-icon.svg
+Update logos
+3 years ago
+fly.svg
+Update logos
+3 years ago
+fogbugz-icon.svg
+Replace logos
+3 years ago
+fogbugz.svg
+Replace logos
+3 years ago
+fomo-icon.svg
+Update logos
+3 years ago
+fomo.svg
+Update logos
+3 years ago
+font-awesome.svg
+Update logos
+3 years ago
+forestadmin-icon.svg
+Update logos
+3 years ago
+forestadmin.svg
+Update logos
+3 years ago
+forever.svg
+change logos preserveAspectRatio to xMidYMid
+10 years ago
+formkeep.svg
+7 new logos — autocode, emacs, formkeep, ink, olapic, sitepoint, xampp
+10 years ago
+fortran.svg
+Update logos
+3 years ago
+foundation.svg
+10 new logos
+10 years ago
+foundationdb-icon.svg
+Add 8 logos
+2 years ago
+foundationdb.svg
+Add 8 logos
+2 years ago
+framer.svg
+Add 8 logos
+3 years ago
+framework7-icon.svg
+Update logos
+5 years ago
+framework7.svg
+Update logos
+5 years ago
+freebsd.svg
+The Big OS update - 14 new logos
+10 years ago
+freedcamp-icon.svg
+Update icons
+6 years ago
+freedcamp.svg
+Update icons
+6 years ago
+freedomdefined.svg
+6 new logos — bing, copyleft, freedomdefined, microsoft-edge, opera, …
+10 years ago
+fresh.svg
+Add 8 logos
+3 years ago
+frontapp.svg
+Update logos
+5 years ago
+fsharp.svg
+9 new logos
+10 years ago
+fuchsia.svg
+Add 8 logos
+6 years ago
+galliumos.svg
+7 new logos — azure, dcos, galliumos, inferno, logmatic, origin, steam
+9 years ago
+game-analytics-icon.svg
+Update logos
+5 years ago
+game-analytics.svg
+Update logos
+5 years ago
+ganache-icon.svg
+Add 12 logos (web3)
+4 years ago
+ganache.svg
+Add 12 logos (web3)
+4 years ago
+gatsby.svg
+add 8 new logos – admob, akka, game-analytics, gatsby, glamorous, jam…
+8 years ago
+geekbot.svg
+6 new logos + stylus update — appbase, codepush, flowxo, geekbot, pro…
+10 years ago
+geetest-icon.svg
+Add 8 logos
+3 years ago
+geetest.svg
+Add 8 logos
+3 years ago
+getyourguide.svg
+Add 10 logos
+5 years ago
+ghost.svg
+change logos preserveAspectRatio to xMidYMid
+10 years ago
+giantswarm.svg
+fix giantswarm
+9 years ago
+gin.svg
+Add 8 logos
+3 years ago
+git-icon.svg
+change logos preserveAspectRatio to xMidYMid
+10 years ago
+git.svg
+change logos preserveAspectRatio to xMidYMid
+10 years ago
+gitboard.svg
+7 new logos — appfog, codeception, gitboard, hoa, terraform, twitch, …
+10 years ago
+github-actions.svg
+Add 8 logos
+4 years ago
+github-copilot.svg
+Add 8 logos
+4 years ago
+github-icon.svg
+8 new logos — aws-iam, fleep, kore, rancher, run-above, sequelize, xa…
+10 years ago
+github-octocat.svg
+change logos preserveAspectRatio to xMidYMid
+10 years ago
+github.svg
+8 new logos — aws-iam, fleep, kore, rancher, run-above, sequelize, xa…
+10 years ago
+gitkraken.svg
+7 new logos — gitkraken, lookback, nodal, remergr, siphon, sqldep, zest
+9 years ago
+gitlab-icon.svg
+Update 7 logos and remove 2
+3 weeks ago
+gitlab.svg
+Update 7 logos and remove 2
+3 weeks ago
+gitter.svg
+7 new logos — aws ses, desk, gitter, google, knockout, promises, rock…
+10 years ago
+gitup.svg
+7 new logos — 100tb, authy, dat, gitup, neonmetrics, productboard, re…
+10 years ago
+glamorous-icon.svg
+Update 2 logos and fix Protractor name
+3 years ago
+glamorous.svg
+Update 2 logos and fix Protractor name
+3 years ago
+gleam.svg
+7 new logos — dropmark, gleam, kloudless, olark, r, supportkit, tomcat
+10 years ago
+glimmerjs.svg
+8 new logos – amazon-chime, amazon-connect, codefund, contentful, eta…
+8 years ago
+glint.svg
+9 new logos
+10 years ago
+glitch-icon.svg
+Add 10 logos
+4 years ago
+glitch.svg
+Add 10 logos
+4 years ago
+gnome-icon.svg
+Add 14 logos
+4 years ago
+gnome.svg
+Add 14 logos
+4 years ago
+gnu-net.svg
+Add 12 logos (web3)
+4 years ago
+gnu.svg
+6 new logos, initial "added" date to json
+10 years ago
+gnupg-icon.svg
+Add 8 logos
+3 years ago
+gnupg.svg
+Add 8 logos
+3 years ago
+go.svg
+Update logos
+6 years ago
+gocd.svg
+7 new logos — bluemix, ethereum, gocd, monero, reindex, snyk, webtorrent
+9 years ago
+godot-icon.svg
+Add 10 logos
+3 years ago
+godot.svg
+Add 10 logos
+3 years ago
+gohorse.svg
+Add 10 logos
+5 years ago
+goland.svg
+Add 8 logos
+3 years ago
+google-360suite.svg
+The google update - 12 new logos
+7 years ago
+google-admob.svg
+Update Google logos
+5 years ago
+google-ads.svg
+The google update - 12 new logos
+7 years ago
+google-adsense.svg
+Update Google logos
+5 years ago
+google-analytics.svg
+Update Google logos
+5 years ago
+google-bard-icon.svg
+Add 8 icons
+2 years ago
+google-bard.svg
+Add 8 icons
+2 years ago
+google-calendar.svg
+Update Google logos
+5 years ago
+google-cloud-functions.svg
+Add google-cloud-functions
+6 years ago
+google-cloud-run.svg
+Add 8 logos
+6 years ago
+google-cloud.svg
+Update Google Cloud logo and add Google Cloud Platform
+7 years ago
+google-data-studio.svg
+Update Google logos
+5 years ago
+google-developers.svg
+Update Google logos
+5 years ago
+google-domains-icon.svg
+Add 8 logos
+3 years ago
+google-domains.svg
+Add 8 logos
+3 years ago
+google-drive.svg
+Update Google logos
+5 years ago
+google-fit.svg
+Update Google logos
+5 years ago
+google-gemini.svg
+Add 9 logos
+2 years ago
+google-gmail.svg
+Update Google logos
+5 years ago
+google-home.svg
+Update Google logos
+5 years ago
+google-icon.svg
+7 new logos — cakephp, delighted, google gmail, google+, lift, rest, …
+10 years ago
+google-keep.svg
+Update Google logos
+5 years ago
+google-maps.svg
+Update Google logos
+5 years ago
+google-marketing-platform.svg
+The google update - 12 new logos
+7 years ago
+google-meet.svg
+Update Google logos
+5 years ago
+google-one.svg
+Update Google logos
+5 years ago
+google-optimize.svg
+Update Google logos
+5 years ago
+google-palm.svg
+Add 9 logos
+2 years ago
+google-pay.svg
+Update 6 logos
+2 years ago
+google-photos.svg
+Update Google logos
+5 years ago
+google-play-console-icon.svg
+Add 8 icons
+2 years ago
+google-play-console.svg
+Add 8 icons
+2 years ago
+google-play-icon.svg
+Update 6 logos
+2 years ago
+google-play.svg
+Update 6 logos
+2 years ago
+google-search-console.svg
+Add 8 logos
+3 years ago
+google-tag-manager.svg
+Update Google logos
+5 years ago
+google-workspace.svg
+Add 8 logos
+2 years ago
+google.svg
+7 new logos — aws ses, desk, gitter, google, knockout, promises, rock…
+10 years ago
+gopher.svg
+change logos preserveAspectRatio to xMidYMid
+10 years ago
+gradio-icon.svg
+Add 9 logos
+2 years ago
+gradio.svg
+Add 9 logos
+2 years ago
+gradle.svg
+Update icons
+6 years ago
+grafana.svg
+add 7 new logos
+7 years ago
+grails.svg
+Update logos
+5 years ago
+grammarly-icon.svg
+Add 8 logos
+3 years ago
+grammarly.svg
+Add 8 logos
+3 years ago
+graphene.svg
+Update logos
+5 years ago
+graphql.svg
+update 5 logos – elasticsearch, firefox, graphql, kotlin, visual-stud…
+8 years ago
+grav.svg
+7 new logos — bowtie, grav, kallithea, ramda, scribd, shogun, xwiki
+10 years ago
+gravatar-icon.svg
+Update logos
+3 years ago
+gravatar.svg
+Update logos
+3 years ago
+graylog-icon.svg
+Update 6 logos
+11 months ago
+graylog.svg
+Update 6 logos
+11 months ago
+greensock-icon.svg
+Add 8 logos
+3 years ago
+greensock.svg
+Add 8 logos
+3 years ago
+gridsome-icon.svg
+Add 10 logos
+6 years ago
+gridsome.svg
+Add 10 logos
+6 years ago
+grommet.svg
+Add 10 logos
+6 years ago
+groovehq.svg
+Update logos
+5 years ago
+grove.svg
+9 new logos < crittercism, elementary, grove, leankit, parsehub, type…
+10 years ago
+growth-book-icon.svg
+Add 8 logos
+3 years ago
+growth-book.svg
+Add 8 logos
+3 years ago
+grpc.svg
+Add 8 logos
+3 years ago
+grunt.svg
+change logos preserveAspectRatio to xMidYMid
+10 years ago
+gulp.svg
+change logos preserveAspectRatio to xMidYMid
+10 years ago
+gunicorn.svg
+9 new logos — aws-mobilehub, bluetooth, chartblocks, gunicorn, looker…
+10 years ago
+gunjs.svg
+Add 8 logos
+3 years ago
+gusto.svg
+Update logos
+3 years ago
+gwt.svg
+change logos preserveAspectRatio to xMidYMid
+10 years ago
+hack.svg
+change logos preserveAspectRatio to xMidYMid
+10 years ago
+hacker-one.svg
+7 new logos — aws-cloudwatch, browserling, hacker-one, humongous, mix…
+10 years ago
+hadoop.svg
+update hadoop again!
+10 years ago
+haiku-icon.svg
+Update logos
+5 years ago
+haiku.svg
+Update logos
+5 years ago
+haml.svg
+change logos preserveAspectRatio to xMidYMid
+10 years ago
+hanami.svg
+Remove old logos
+6 years ago
+handlebars.svg
+change logos preserveAspectRatio to xMidYMid
+10 years ago
+hapi.svg
+Update 10 logos
+6 years ago
+hardhat-icon.svg
+Add 12 logos (web3)
+4 years ago
+hardhat.svg
+Add 12 logos (web3)
+4 years ago
+harness-icon.svg
+Add 8 logos
+3 years ago
+harness.svg
+Add 8 logos
+3 years ago
+hashicorp-icon.svg
+Add 8 logos
+3 years ago
+hashicorp.svg
+Add 8 logos
+3 years ago
+hashnode-icon.svg
+Update logos
+5 years ago
+hashnode.svg
+Update logos
+5 years ago
+haskell-icon.svg
+Update icons
+6 years ago
+haskell.svg
+Update icons
+6 years ago
+hasura-icon.svg
+Update logos
+3 years ago
+hasura.svg
+Update logos
+3 years ago
+haxe.svg
+change logos preserveAspectRatio to xMidYMid
+10 years ago
+haxl.svg
+7 new logos — forest, haxl, instagram, intercom, opbeat, supergiant, …
+9 years ago
+hbase.svg
+7 new logos — database labs, flarum, fluxxor, hbase, mention, sass-do…
+10 years ago
+hcaptcha-icon.svg
+Add 8 logos
+3 years ago
+hcaptcha.svg
+Add 8 logos
+3 years ago
+headlessui-icon.svg
+Add 8 logos
+3 years ago
+headlessui.svg
+Add 8 logos
+3 years ago
+heap-icon.svg
+Update logos
+3 years ago
+heap.svg
+Update logos
+3 years ago
+helm.svg
+Add 8 logos
+3 years ago
+helpscout-icon.svg
+Update logos
+5 years ago
+helpscout.svg
+Update logos
+5 years ago
+hermes.svg
+Add 8 logos
+3 years ago
+heroku-icon.svg
+Update 10 logos
+6 years ago
+heroku-redis.svg
+7 new logos — api-ai, heroku-redis, locent, preact, redspread, redux,…
+9 years ago
+heroku.svg
+Update 10 logos
+6 years ago
+hexo.svg
+8 new logos — brunch, drip, hexo, jest, kirby, onesignal, opera, thimble
+10 years ago
+hhvm.svg
+update tastejs and hhvm
+10 years ago
+hibernate.svg
+8 new logos — aws-api-gateway, bitnami, cloudacademy, consul, hiberna…
+10 years ago
+highcharts.svg
+7 new logos — batch, crateio, highcharts, jsdelivr, keystonejs, wagta…
+10 years ago
+hipercard.svg
+12 new logos - the money update
+9 years ago
+homebrew.svg
+Add 10 logos
+5 years ago
+hono.svg
+Add 8 logos
+2 years ago
+hookstate.svg
+Add 8 logos
+3 years ago
+hootsuite-icon.svg
+Add 12 logos
+3 years ago
+hootsuite.svg
+Add 12 logos
+3 years ago
+hosted-graphite.svg
+9 new logos — hosted-graphite, influxdb, librato, netlify, opsgenie, …
+10 years ago
+hostgator-icon.svg
+Update logos
+5 years ago
+hostgator.svg
+Update logos
+5 years ago
+hotjar-icon.svg
+Update logos
+3 years ago
+hotjar.svg
+Update logos
+3 years ago
+houndci.svg
+9 new logos — hound, kickstarter, namecheap, prestashop, rabbitmq, sh…
+10 years ago
+html-5.svg
+change logos preserveAspectRatio to xMidYMid
+10 years ago
+html5-boilerplate.svg
+change logos preserveAspectRatio to xMidYMid
+10 years ago
+htmx-icon.svg
+Add 8 logos
+11 months ago
+htmx.svg
+Add 8 logos
+11 months ago
+httpie-icon.svg
+Add 8 logos
+3 years ago
+httpie.svg
+Add 8 logos
+3 years ago
+hubspot.svg
+change logos preserveAspectRatio to xMidYMid
+10 years ago
+hugging-face-icon.svg
+Add 9 logos
+2 years ago
+hugging-face.svg
+Add 9 logos
+2 years ago
+huggy.svg
+Add 8 logos
+4 years ago
+hugo.svg
+add 6 new logos and update 4
+7 years ago
+humongous.svg
+7 new logos — aws-cloudwatch, browserling, hacker-one, humongous, mix…
+10 years ago
+hyper.svg
+🎉 1000 logos! add 8 logos – ava, branch, cypress, fabric_io, fastlane…
+8 years ago
+hyperapp.svg
+Update 2 logos
+6 years ago
+ibm.svg
+Update logos
+5 years ago
+ieee.svg
+7 new logos — google adsense, google adwords, ieee, qt, terminal, viv…
+10 years ago
+ietf.svg
+Add 10 logos
+3 years ago
+ifttt.svg
+Update icons
+6 years ago
+imagemin.svg
+change logos preserveAspectRatio to xMidYMid
+10 years ago
+imba-icon.svg
+Add 8 logos
+3 years ago
+imba.svg
+Add 8 logos
+3 years ago
+immer-icon.svg
+Add 8 logos
+4 years ago
+immer.svg
+Add 8 logos
+4 years ago
+immutable.svg
+7 new logos — baker street, eager, immutable, manifoldjs, react-route…
+10 years ago
+impala.svg
+7 new logos — cloudera, dreamfactory, impala, kontena, prott, reapp, …
+10 years ago
+importio-icon.svg
+Update 7 logos and remove 2
+3 weeks ago
+importio.svg
+Update 7 logos and remove 2
+3 weeks ago
+incident-icon.svg
+Add 8 logos
+2 years ago
+incident.svg
+Add 8 logos
+2 years ago
+infer.svg
+change logos preserveAspectRatio to xMidYMid
+10 years ago
+inferno.svg
+7 new logos — azure, dcos, galliumos, inferno, logmatic, origin, steam
+9 years ago
+influxdb-icon.svg
+Update logos
+3 years ago
+influxdb.svg
+Update logos
+3 years ago
+ink.svg
+update ink logo
+10 years ago
+insomnia.svg
+Add 8 logos
+4 years ago
+instagram-icon.svg
+7 new logos — forest, haxl, instagram, intercom, opbeat, supergiant, …
+9 years ago
+instagram.svg
+working categories and tags
+10 years ago
+intel.svg
+Add 12 logos
+3 years ago
+intellij-idea.svg
+Update logos
+3 years ago
+intercom-icon.svg
+Update logos
+5 years ago
+intercom.svg
+Update logos
+5 years ago
+internet-computer-icon.svg
+Add 8 logos
+last year
+internet-computer.svg
+Add 8 logos
+last year
+internetexplorer.svg
+6 new logos, initial "added" date to json
+10 years ago
+invision-icon.svg
+Update logos
+5 years ago
+invision.svg
+Update logos
+5 years ago
+ionic-icon.svg
+Update logos
+5 years ago
+ionic.svg
+Update logos
+5 years ago
+ios.svg
+add 6 new logos and update 4
+7 years ago
+iron-icon.svg
+Update icons
+6 years ago
+iron.svg
+Update icons
+6 years ago
+itsalive-icon.svg
+Update logos
+5 years ago
+itsalive.svg
+Update logos
+5 years ago
+jade.svg
+change logos preserveAspectRatio to xMidYMid
+10 years ago
+jamstack-icon.svg
+Update logos
+5 years ago
+jamstack.svg
+Update logos
+5 years ago
+jasmine.svg
+change logos preserveAspectRatio to xMidYMid
+10 years ago
+java.svg
+change logos preserveAspectRatio to xMidYMid
+10 years ago
+javascript.svg
+change logos preserveAspectRatio to xMidYMid
+10 years ago
+jcb.svg
+12 new logos - the money update
+9 years ago
+jekyll.svg
+working categories and tags
+10 years ago
+jenkins.svg
+change logos preserveAspectRatio to xMidYMid
+10 years ago
+jest.svg
+Update 4 logos
+6 years ago
+jetbrains-icon.svg
+Update logos
+3 years ago
+jetbrains-space-icon.svg
+Add 8 logos
+3 years ago
+jetbrains-space.svg
+Add 8 logos
+3 years ago
+jetbrains.svg
+Update logos
+3 years ago
+jfrog.svg
+Add 8 logos
+4 years ago
+jhipster-icon.svg
+Update logos
+5 years ago
+jhipster.svg
+Update logos
+5 years ago
+jira.svg
+add 6 new logos and update 4
+7 years ago
+joomla.svg
+change logos preserveAspectRatio to xMidYMid
+10 years ago
+jotai.svg
+Add 8 logos
+3 years ago
+jquery-mobile.svg
+7 new logos — alfresco, cloud9, cpanel, flat-ui, jquery-mobile, posit…
+10 years ago
+jquery.svg
+make wide logos 512px
+10 years ago
+jruby.svg
+9 new logos — atomic, behance, deviantart, dribbble, jruby, marvel, p…
+10 years ago
+jsbin.svg
+change logos preserveAspectRatio to xMidYMid
+10 years ago
+jsdelivr.svg
+7 new logos — batch, crateio, highcharts, jsdelivr, keystonejs, wagta…
+10 years ago
+jsdom.svg
+add 7 new logos
+7 years ago
+jsfiddle.svg
+Update logos
+3 years ago
+json-ld.svg
+Add 12 logos
+2 years ago
+json-schema-icon.svg
+Add 8 logos
+last year
+json-schema.svg
+Add 8 logos
+last year
+json.svg
+change logos preserveAspectRatio to xMidYMid
+10 years ago
+jspm.svg
+Update logos
+5 years ago
+jss.svg
+Add 8 logos
+5 years ago
+juju.svg
+add 7 new logos — 6px, algolia, angellist, cockpit, discord, juju, mantl
+9 years ago
+julia.svg
+Update logos
+6 years ago
+jupyter.svg
+Add 8 logos
+6 years ago
+jwt-icon.svg
+Add 8 logos
+4 years ago
+jwt.svg
+Add 8 logos
+4 years ago
+kafka-icon.svg
+Update 4 logos
+6 years ago
+kafka.svg
+Update 4 logos
+6 years ago
+kaios.svg
+Add 9 logos
+7 years ago
+kallithea.svg
+7 new logos — bowtie, grav, kallithea, ramda, scribd, shogun, xwiki
+10 years ago
+karma.svg
+change logos preserveAspectRatio to xMidYMid
+10 years ago
+katalon-icon.svg
+Add 8 logos
+2 years ago
+katalon.svg
+Add 8 logos
+2 years ago
+kde.svg
+Add 10 logos
+5 years ago
+keen.svg
+change logos preserveAspectRatio to xMidYMid
+10 years ago
+kemal.svg
+7 new logos — asana, concourse, crystal, kemal, linkerd, pug, reactivex
+9 years ago
+keycdn-icon.svg
+Update logos
+5 years ago
+keycdn.svg
+Update logos
+5 years ago
+keydb-icon.svg
+Add 8 logos
+2 years ago
+keydb.svg
+Add 8 logos
+2 years ago
+keystonejs.svg
+Minor fixes
+4 years ago
+khan_academy-icon.svg
+Update logos
+5 years ago
+khan_academy.svg
+Update logos
+5 years ago
+kibana.svg
+Update logos
+3 years ago
+kickstarter-icon.svg
+Update logos
+5 years ago
+kickstarter.svg
+Update logos
+5 years ago
+kinto-icon.svg
+Update logos
+5 years ago
+kinto.svg
+Update logos
+5 years ago
+kirby-icon.svg
+Update logos
+5 years ago
+kirby.svg
+Update logos
+5 years ago
+knex.svg
+10 new logos — broccoli, fabric, intercom, knex, modulus, origami, re…
+10 years ago
+knockout.svg
+7 new logos — aws ses, desk, gitter, google, knockout, promises, rock…
+10 years ago
+koa.svg
+Add 10 logos
+6 years ago
+kong-icon.svg
+Update logos
+5 years ago
+kong.svg
+Update logos
+5 years ago
+kops.svg
+Add 8 logos
+7 years ago
+koreio.svg
+7 new logos — chevereto, envoyer, flocker, kore, t3, weave, wiredtree
+10 years ago
+kotlin-icon.svg
+Update 4 logos
+3 years ago
+kotlin.svg
+Update 4 logos
+3 years ago
+kraken.svg
+change logos preserveAspectRatio to xMidYMid
+10 years ago
+krakenjs.svg
+change logos preserveAspectRatio to xMidYMid
+10 years ago
+ktor-icon.svg
+Add 8 logos
+3 years ago
+ktor.svg
+Add 8 logos
+3 years ago
+kubernetes.svg
+rename kubernetes logo
+7 years ago
+kustomer.svg
+add 6 new logos and update 4
+7 years ago
+languagetool.svg
+Add 8 logos
+3 years ago
+laravel.svg
+Update icons
+6 years ago
+lastfm.svg
+4 new logos
+10 years ago
+lateral-icon.svg
+Update logos
+3 years ago
+lateral.svg
+Update logos
+3 years ago
+launchdarkly-icon.svg
+Add 8 logos
+3 years ago
+launchdarkly.svg
+Add 8 logos
+3 years ago
+launchrock.svg
+add 7 new logos and update nodejs — ampersand, aurelia, containership…
+9 years ago
+leaflet.svg
+Update 4 logos
+5 years ago
+leankit-icon.svg
+Update icons
+6 years ago
+leankit.svg
+Update icons
+6 years ago
+lerna.svg
+Add 8 logos
+4 years ago
+less.svg
+7 new logos / code refactor
+10 years ago
+lets-cloud.svg
+Add 10 logos
+5 years ago
+letsencrypt.svg
+7 new logos – certbot, doubleclick, letsencrypt, marko, morpheus, rax…
+8 years ago
+leveldb.svg
+8 new logos < hoodie, leveldb, nodebots, sencha, sourcetree, styleci,…
+10 years ago
+lexical-icon.svg
+Add 8 logos
+2 years ago
+lexical.svg
+Add 8 logos
+2 years ago
+liftweb.svg
+7 new logos — cakephp, delighted, google gmail, google+, lift, rest, …
+10 years ago
+lighthouse.svg
+Update Google logos
+5 years ago
+lightstep-icon.svg
+Add 8 logos
+3 years ago
+lightstep.svg
+Add 8 logos
+3 years ago
+lighttpd.svg
+7 new logos — cucumber, dyndns, lighttpd, magneto, mozilla, vault, wp…
+10 years ago
+linear-icon.svg
+Add 8 logos
+2 years ago
+linear.svg
+Add 8 logos
+2 years ago
+linkedin-icon.svg
+Update 4 logos
+5 years ago
+linkedin.svg
+Update 4 logos
+5 years ago
+linkerd.svg
+7 new logos — asana, concourse, crystal, kemal, linkerd, pug, reactivex
+9 years ago
+linode.svg
+7 new logos — aurous, floodio, linode, quora, rollupjs, sameroom, turret
+10 years ago
+linux-mint.svg
+Update logos
+3 years ago
+linux-tux.svg
+add 9 new logos – caffe2, ebanx, fly, IBM, mapbox, pingy, scaledrone,…
+8 years ago
+lit-icon.svg
+Add 11 logos
+4 years ago
+lit.svg
+Add 11 logos
+4 years ago
+litmus.svg
+7 new logos — apitools, feathersjs, litmus, oracle, pivotal tracker, …
+10 years ago
+loader.svg
+10 new logos
+10 years ago
+lodash.svg
+change logos preserveAspectRatio to xMidYMid
+10 years ago
+logentries.svg
+fix aspectRatio
+10 years ago
+logstash.svg
+Add 10 logos
+6 years ago
+lookback.svg
+Update logos
+3 years ago
+looker-icon.svg
+Update logos
+5 years ago
+looker.svg
+Update logos
+5 years ago
+loom-icon.svg
+Update logos
+3 years ago
+loom.svg
+Add 10 logos
+5 years ago
+loopback-icon.svg
+Update icons
+6 years ago
+loopback.svg
+Update icons
+6 years ago
+losant.svg
+7 new logos — bugsnag, graphene, graphql, losant, passbolt, sherlock,…
+9 years ago
+lua.svg
+9 new logos
+10 years ago
+lucene.net.svg
+change logos preserveAspectRatio to xMidYMid
+10 years ago
+lucene.svg
+Update logos
+3 years ago
+lumen.svg
+7 new logos — cloudant, grape, jelastic, lumen, metabase, quay, rkt
+10 years ago
+macOS.svg
+Update icons
+6 years ago
+madge.svg
+Add 8 logos
+5 years ago
+maestro.svg
+12 new logos - the money update
+9 years ago
+mageia.svg
+The Big OS update - 14 new logos
+10 years ago
+mailchimp-freddie.svg
+change logos preserveAspectRatio to xMidYMid
+10 years ago
+mailchimp.svg
+change logos preserveAspectRatio to xMidYMid
+10 years ago
+maildeveloper.svg
+Update 2 logos
+4 years ago
+mailgun-icon.svg
+Update logos
+3 years ago
+mailgun.svg
+Update logos
+3 years ago
+mailjet-icon.svg
+Update logos
+3 years ago
+mailjet.svg
+Update logos
+3 years ago
+malinajs.svg
+Add 11 logos
+4 years ago
+manjaro.svg
+Add 14 logos
+4 years ago
+mantine-icon.svg
+Add 8 logos
+3 years ago
+mantine.svg
+Add 8 logos
+3 years ago
+mapbox-icon.svg
+Update logos
+5 years ago
+mapbox.svg
+Update logos
+5 years ago
+maps-me.svg
+7 new logos — aws sns, composer, derby, maps-me, medium, testmunk, zulip
+10 years ago
+mapzen-icon.svg
+Update logos
+5 years ago
+mapzen.svg
+Update logos
+5 years ago
+mariadb-icon.svg
+Update 10 logos
+6 years ago
+mariadb.svg
+Update 10 logos
+6 years ago
+marionette.svg
+change logos preserveAspectRatio to xMidYMid
+10 years ago
+markdown.svg
+change logos preserveAspectRatio to xMidYMid
+10 years ago
+marko.svg
+7 new logos – certbot, doubleclick, letsencrypt, marko, morpheus, rax…
+8 years ago
+marvel.svg
+Update logos
+5 years ago
+mastercard.svg
+12 new logos - the money update
+9 years ago
+mastodon-icon.svg
+Add 10 logos
+4 years ago
+mastodon.svg
+Add 10 logos
+4 years ago
+material-ui.svg
+Update logos
+3 years ago
+materializecss.svg
+update 3 logos. — algolia, rails and webpack
+9 years ago
+matomo-icon.svg
+Add 8 logos
+3 years ago
+matomo.svg
+Add 8 logos
+3 years ago
+matplotlib-icon.svg
